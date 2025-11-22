@@ -1,0 +1,102 @@
+/* ----------------------------- */
+/* AJUSTES GENERALES */
+/* ----------------------------- */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #dedede;
+    padding: 5px;
+    margin: 15px;
+    font-size: 22px;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* ----------------------------- */
+/* GRID DE IMÁGENES (PLANETAS) */
+/* ----------------------------- */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+figure {
+    text-align: center;
+}
+
+img {
+    width: 100%;
+    border: 5px solid blue;
+    border-radius: 30px;
+}
+
+figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+li {
+    margin-top: 20px;
+}
+
+/* ----------------------------- */
+/* MEDIA QUERIES (REQUISITO DE LA TAREA) */
+/* ----------------------------- */
+
+/* 1️⃣ Ajuste para pantallas medianas */
+@media (max-width: 900px) {
+    body {
+        font-size: 20px;
+        margin: 10px;
+    }
+
+    img {
+        border-radius: 25px;
+    }
+}
+
+/* 2️⃣ Ajuste del grid para tablets */
+@media (max-width: 700px) {
+    .grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 20px;
+    }
+}
+
+/* 3️⃣ Ajuste para móviles */
+@media (max-width: 500px) {
+    body {
+        font-size: 18px;
+        margin: 5px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    img {
+        border-width: 4px;
+        border-radius: 20px;
+    }
+}
+
+/* 4️⃣ Ajuste del grid para móviles pequeños */
+@media (max-width: 350px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
